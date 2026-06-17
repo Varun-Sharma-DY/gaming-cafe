@@ -6,7 +6,7 @@ export const GAMES: Game[] = [
     title: 'FIFA 26 (EA Sports FC)',
     genre: 'Sports / Football',
     rating: 4.8,
-    image: '/src/assets/images/fifa26_cover_1779702817075.png',
+    image: '/images/fifa26_cover_1779702817075.png',
     logoText: 'FIFA 26',
     availableOnPS5: true,
     playersCount: '1-4 Players / Co-op'
@@ -16,7 +16,7 @@ export const GAMES: Game[] = [
     title: 'The Amazing Spider-Man',
     genre: 'Action-Adventure / Superhero',
     rating: 4.9,
-    image: '/src/assets/images/spider_hero_cover_1779703010107.png',
+    image: '/images/spider_hero_cover_1779703010107.png',
     logoText: 'SPIDERMAN',
     availableOnPS5: true,
     playersCount: 'Single Player'
@@ -26,7 +26,7 @@ export const GAMES: Game[] = [
     title: 'WWE 2K25',
     genre: 'Fighting / Wrestling',
     rating: 4.7,
-    image: '/src/assets/images/wwe2k25_cover_1779702845251.png',
+    image: '/images/wwe2k25.png',
     logoText: 'WWE 2K25',
     availableOnPS5: true,
     playersCount: '1-4 Players / Co-op'
@@ -36,7 +36,7 @@ export const GAMES: Game[] = [
     title: 'Forza Horizon 5',
     genre: 'Racing / Open World',
     rating: 4.7,
-    image: '/src/assets/images/forza5_cover_1779702860000.png',
+    image: '/images/forza5_cover_1779702860000.png',
     logoText: 'FORZA 5',
     availableOnPS5: true,
     playersCount: '1-4 Players'
@@ -46,7 +46,7 @@ export const GAMES: Game[] = [
     title: 'Counter-Strike: GO / CS2',
     genre: 'Shooting / Multiplayer',
     rating: 4.8,
-    image: '/src/assets/images/csgo_cover_1779702877220.png',
+    image: '/images/csgo_cover_1779702877220.png',
     logoText: 'CSGO',
     availableOnPS5: true,
     playersCount: 'Online Multiplayer'
@@ -56,7 +56,7 @@ export const GAMES: Game[] = [
     title: 'Valorant',
     genre: 'Shooting / Tactical Group',
     rating: 4.6,
-    image: '/src/assets/images/valorant_cover_1779702909253.png',
+    image: '/images/valorant_cover_1779702909253.png',
     logoText: 'VALORANT',
     availableOnPS5: true,
     playersCount: 'Online Multiplayer'
@@ -66,7 +66,7 @@ export const GAMES: Game[] = [
     title: 'Fortnite',
     genre: 'Battle Royale / Action',
     rating: 4.5,
-    image: '/src/assets/images/fortnite_cover_1779702926343.png',
+    image: '/images/fortnite_cover_1779702926343.png',
     logoText: 'FORTNITE',
     availableOnPS5: true,
     playersCount: 'Online Multiplayer'
@@ -76,7 +76,7 @@ export const GAMES: Game[] = [
     title: 'GTA V (Grand Theft Auto 5)',
     genre: 'Open World / Action',
     rating: 4.9,
-    image: '/src/assets/images/gta5_cover_1779702945485.png',
+    image: '/images/gta5_cover_1779702945485.png',
     logoText: 'GTA V',
     availableOnPS5: true,
     playersCount: 'Single Player / Co-op'
@@ -86,7 +86,7 @@ export const GAMES: Game[] = [
     title: 'Hitman (World of Assassination)',
     genre: 'Stealth / Mission Action',
     rating: 4.6,
-    image: '/src/assets/images/hitman_cover_1779702963160.png',
+    image: '/images/hitman_cover_1779702963160.png',
     logoText: 'HITMAN',
     availableOnPS5: true,
     playersCount: 'Single Player'
@@ -96,7 +96,7 @@ export const GAMES: Game[] = [
     title: 'Ghost of Tsushima',
     genre: 'Action / Samurai',
     rating: 4.9,
-    image: '/src/assets/images/tsushima_cover_1779702982000.png',
+    image: '/images/tsushima_cover_1779702982000.png',
     logoText: 'TSUSHIMA',
     availableOnPS5: true,
     playersCount: 'Single Player / Co-op'
